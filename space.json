@@ -1,0 +1,8 @@
+{
+  "description": "A diary mini-app where the user drops a short note and/or several photos and videos and it becomes that day's diary entry, saved by date.",
+  "entry": "client/dist/index.html",
+  "name": "일기 미니앱",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "ilgi-miniaeb"
+}
